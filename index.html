@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stopwatch — Bobokulov Shakhzod</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="top">
+    <h1>⏱️ Stopwatch</h1>
+    <div class="tools">
+      <span class="muted small">Space = Start/Pause, L = Lap, R = Reset</span>
+      <button id="themeBtn" class="btn ghost">🌙</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card display">
+      <div id="screen" class="screen">00:00.00</div>
+      <div class="mini">
+        <span>Total laps: <b id="lapCount">0</b></span>
+        <span>Avg lap: <b id="avgLap">—</b></span>
+      </div>
+      <div class="actions">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="lapBtn" class="btn ghost" disabled>Lap</button>
+        <button id="resetBtn" class="btn ghost" disabled>Reset</button>
+        <span class="grow"></span>
+        <button id="copyBtn" class="btn ghost">📋 Copy time</button>
+        <button id="exportBtn" class="btn ghost">⬇ CSV</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Laps</h3>
+      <div class="table-wrap">
+        <table class="laps">
+          <thead>
+            <tr><th>#</th><th>Lap</th><th>Total</th><th>Δ Prev</th></tr>
+          </thead>
+          <tbody id="lapBody"><tr class="muted"><td colspan="4">No laps yet</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">© 2025 • Built by <b>Bobokulov Shakhzod</b></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
